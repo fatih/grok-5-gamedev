@@ -10,6 +10,18 @@ There was no single prompt behind it. More than 30 agents worked at the same tim
 
 Much of this is an artistic choice, and I know it's highly subjective. Your taste or your own idea might be better than mine. Agents will do their best with what you give them, but they don't know what you like until you tell them. So it's important to keep steering them, and to stop them when they go the wrong way. Taste is a very personal thing, and steering well takes some of your own. I think reading books, listening to classical music, knowing a bit about typography and things like that all help.
 
+## Try the demo
+
+I put together a short, free demo of Ultora that showcases some of the game's mechanics and visuals. You follow one road and fight three card battles, which takes a few minutes. The game is still a work in progress.
+
+| Platform | Download | You need |
+|---|---|---|
+| macOS | [Download for macOS](https://github.com/fatih/grok-5-gamedev/releases/download/v0.1.1/ultora-demo-v0.1.1-macos.dmg) | A Mac with Apple silicon |
+| Windows | [Download for Windows](https://github.com/fatih/grok-5-gamedev/releases/download/v0.1.1/ultora-demo-v0.1.1-windows.zip) | 64-bit Windows 10 or 11 |
+| Linux | [Download for Linux](https://github.com/fatih/grok-5-gamedev/releases/download/v0.1.1/ultora-demo-v0.1.1-linux.tar.gz) | 64-bit Linux (x86_64) |
+
+The builds aren't signed by a registered developer, so macOS and Windows may warn you the first time. The [release page](https://github.com/fatih/grok-5-gamedev/releases/tag/v0.1.1) explains how to open the demo and lists the controls.
+
 ## Start here
 
 | If you want to | Read |
@@ -83,7 +95,7 @@ Each trick has a goal, a prompt template, a short explanation, a before and afte
 - All prompts are **templates**. They were rewritten in general form from the tasks our agents ran. Replace the `<placeholders>`.
 - Votes come from blind comparisons by groups of agents, run during development. Treat them as evidence from one game.
 - Pictures are from development builds of Ultora, which is still in progress. Some are cropped.
-- This repository holds no game code or assets.
+- This repository holds no game source code or reusable assets. The [demo](#try-the-demo) is a playable build with its own terms.
 
 ## License
 
