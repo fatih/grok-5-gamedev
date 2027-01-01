@@ -1,0 +1,30 @@
+Copyright (c) 2027 Fatih Arslan
+
+This repository has two sets of terms.
+
+1. Text and prompt templates: CC BY 4.0
+
+The written content of this repository, including all Markdown files and
+the prompt templates in them, is licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+You may share and adapt this material for any purpose, including
+commercially, as long as you give appropriate credit, provide a link to
+the license, and indicate if changes were made.
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Suggested credit: "Making games with Grok 5" by Fatih Arslan,
+https://github.com/fatih/grok-5-gamedev, CC BY 4.0.
+
+2. Images and media: all rights reserved
+
+All screenshots, images, animations and other media in this repository,
+including every file under media/, are excluded from the CC BY 4.0
+license. All rights reserved. You may not copy, modify, distribute or
+reuse them without prior written permission, except for viewing them as
+part of this repository on GitHub.
+
+No rights to the game Ultora, its code, art, story or other content are
+granted.
